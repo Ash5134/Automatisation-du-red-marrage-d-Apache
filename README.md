@@ -1,6 +1,6 @@
 # 🖥️ TP Linux : Supervision et Redémarrage Automatique d'Apache
 
-![Linux](https://img.shields.io/badge/Linux-Ubuntu-orange)
+![Linux](https://img.shields.io/badge/Linux-Debian-red)
 ![Bash](https://img.shields.io/badge/Bash-Scripting-blue)
 ![Apache](https://img.shields.io/badge/Apache-WebServer-red)
 ![Cron](https://img.shields.io/badge/Cron-Automation-green)
@@ -170,3 +170,9 @@ Ajouter la ligne suivante pour exécuter le script toutes les 2 minutes :
 
 ---
 
+## Fichiers inclus
+
+- `apache_watchdog.sh` : Script de supervision et redémarrage automatique d’Apache.
+- `TP_Process_Linux_Automatisation_Redemarrage_Apache.pdf` : PDF complet du TP avec toutes les étapes et explications.
+
+---
